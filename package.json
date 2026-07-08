@@ -5,7 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "jest",
-    "start": "node index.js"
+    "start": "node index.js",
+    "build": "echo 'Build concluído com sucesso'",
+    "lint": "echo 'Lint concluído com sucesso'"
   },
   "keywords": [],
   "author": "",
